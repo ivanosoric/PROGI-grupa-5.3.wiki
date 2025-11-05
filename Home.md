@@ -1,9 +1,9 @@
-Ovaj projekt je reultat timskog rada u sklopu projeknog zadatka kolegija [Programsko inženjerstvo](https://www.fer.unizg.hr/predmet/proinz) na Fakultetu elektrotehnike i računarstva Sveučilišta u Zagrebu.
+# Programsko inženjerstvo ak.god 2024./2025
+## Sveučilište u Zagrebu
+## Fakultet elektrotehnike i računarstva
+# Naziv projekta
 
-### Članovi tima: 
- Ivano Sorić - arhitektura i docs,
- Katarina Bencun - backend,
- Adrijan Lazanja - backend,
- Ivan Petrović - UML dijagrami i arhitektura, 
- Mia Bagarić - frontend ,
- Domagoj Vitković - frontend
+##### Tim: <TG05.3>
+##### REST-API
+
+##### Nastavnik: Vlado Sruk
