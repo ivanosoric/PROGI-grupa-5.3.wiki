@@ -1,11 +1,12 @@
-| Rev. | Opis promjene/dodatka | Autori  | Datum      |
-| ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Na  |a| 27.10.2024 |
-|  0.2 | Opa acw                   |a       |31.10.2024.            |
-|  0.3 | Na                  |  a      |  5.11.2024.           |  
-|  0.4 | Doa wef                   | a      | 5.11.2024           |  
-|  0.5 | Doa                    | a       | 9.11.2024            |  
-|  0.6 | Da   e                 | a   qef   | 10.11.2024           |  
-|  0.7 | Oa                    | a    | 11.11.2024           |  
-|  0.8 | Da              | a    | 12.11.2024           |  
-|  0.9 | Da        | a   | 14.11.2024  | 
+| Rev. | Opis promjene/dodatka                                                                 | Autori                       | Datum        |
+|------|----------------------------------------------------------------------------------------|------------------------------|--------------|
+| 0.1  | Kreiran osnovni kostur dokumentacije i početno strukturiranje sadržaja                | Ivano Sorić                  | 20.10.2024   |
+| 0.2  | Dodana uvodna sekcija i opis poslovnog problema                                       | Ivan Petrović               | 22.10.2024   |
+| 0.3  | Provedena analiza korisničkih potreba i izrađen početni popis funkcionalnosti         | Ivano Sorić                  | 25.10.2024   |
+| 0.4  | Izrađena specifikacija korisničkih uloga i definiran tok interakcija                  | Ivan Petrović               | 27.10.2024   |
+| 0.5  | Dodani dijagrami slučajeva korištenja (Use Case)                                      | Ivan Petrović               | 30.10.2024   |
+| 0.6  | Kreirana struktura baze podataka i dodani ER dijagrami                                | Katarina Bencun                 | 02.11.2024   |
+| 0.7  | Opisana logika glavnih poslovnih procesa i definirani tokovi podataka                 | Ivano Sorić                  | 05.11.2024   |
+| 0.8  | Dodana poglavlja o arhitekturi sustava i tehničkim pretpostavkama                     | Ivan Petrović               | 07.11.2024   |
+| 0.9  | Provedena revizija dokumentacije, ispravci i usklađivanje terminologije               | Ivano Sorić                  | 10.11.2024   |
+| 1.0  | Dovršena finalna verzija dokumentacije i priprema za predaju                          | Ivan Petrović               | 12.11.2024   |
