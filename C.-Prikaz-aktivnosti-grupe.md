@@ -88,3 +88,27 @@
 >> Priprema sustava za konačnu predaju  
 >> Dogovor oko raspodjele preostalih zadataka 
 
+---
+
+## B. Prikaz aktivnosti grupe
+
+**Napomena:** Doprinos članova u pojedinim aktivnostima prikazan je u postocima te predstavlja relativni udio rada pojedinog člana u odnosu na ukupni rad uložen u pojedinu aktivnost.
+
+| Aktivnost | Ivan Petrović | Ivano Sorić | Katarina Bencun | Adrijan Lazanja | Mia Bagarić | Domagoj Vitković |
+|----------|--------|--------|--------|--------|--------|--------|
+| Upravljanje projektom | - | 70% | 30% | - | - | - |
+| Opis projektnog zadatka | 10% | 20% | 20% | 20% | 10% | 20% |
+| Funkcionalni zahtjevi | 70% | 20% | - | - | 10% | - |
+| Opis pojedinih obrazaca | 70% | 30% | - | - | - | - |
+| Dijagram obrazaca | 40% | 40% | 20% | - | - | - |
+| Sekvencijski dijagrami | - | 100% | - | - | - | - |
+| Arhitektura i dizajn sustava | 40% | 40% | - | - | - | - |
+| Baza podataka | - | - | 100% | - | - | - |
+| Dijagram razreda | 90% | 10% | - | - | - | - |
+| Dijagram aktivnosti | 100% | - | - | - | - | - |
+| Dijagram komponenti | 100% | - | - | - | - | - |
+| Ispitivanje programskog rješenja | - | - | - | 100% | - | - |
+| Dijagram razmještaja | 100% | - | - | - | - | - |
+| Upute za puštanje u pogon | - | - | 100% | - | - | - |
+| Izrada aplikacije | 5% | 20% | 20% | 20% | 10% | 25% |
+| Izrada prezentacije | - | - | - | - | 100% | - |
