@@ -112,3 +112,43 @@
 | Upute za puštanje u pogon | - | - | 100% | - | - | - |
 | Izrada aplikacije | 5% | 20% | 20% | 20% | 10% | 25% |
 | Izrada prezentacije | - | - | - | - | 100% | - |
+
+---
+
+## Dijagram aktivnosti kroz vrijeme
+
+Prikazani dijagram aktivnosti prikazuje commitove po tjednima, pri čemu završne promjene iz tekućeg tjedna nisu u potpunosti prikazane zbog načina generiranja GitHub statistika.
+
+
+![Graf aktivnosti](https://github.com/soric27/Progi-grupa-5.3/blob/main/docs/aktivnost/graf_aktivnosti.png?raw=true)
+
+### Ivan Petrović
+
+![Graf aktivnosti](https://github.com/soric27/Progi-grupa-5.3/blob/main/docs/aktivnost/ivan.png?raw=true)
+
+### Ivano Sorić
+
+![Graf aktivnosti](https://github.com/soric27/Progi-grupa-5.3/blob/main/docs/aktivnost/ivano.png?raw=true)
+
+### Katarina Bencun 
+
+![Graf aktivnosti](https://github.com/soric27/Progi-grupa-5.3/blob/main/docs/aktivnost/katarina.png?raw=true)
+
+### Adrijan Lazanja
+
+![Graf aktivnosti](https://github.com/soric27/Progi-grupa-5.3/blob/main/docs/aktivnost/adrijan.png?raw=true)
+
+### Mia Bagarić
+
+![Graf aktivnosti](https://github.com/soric27/Progi-grupa-5.3/blob/main/docs/aktivnost/mia.png?raw=true)
+
+### Domagoj Vitković
+
+![Graf aktivnosti](https://github.com/soric27/Progi-grupa-5.3/blob/main/docs/aktivnost/domagoj.png?raw=true)
+
+---
+
+
+
+
+
