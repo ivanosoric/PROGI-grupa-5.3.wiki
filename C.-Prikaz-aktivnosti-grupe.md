@@ -77,3 +77,14 @@
 >> Ažuriranje i finalizacija dokumentacije  
 
 ---
+
+## 6. sastanak
+**Datum:** 14. siječnja 2026.  
+**Prisustvovali:** Ivan Petrović, Ivano Sorić, Katarina Bencun, Adrijan Lazanja, Mia Bagarić, Domagoj Vitković  
+
+### Teme sastanka 
+
+>> Većina planiranih funkcionalnosti je implementirana  
+>> Priprema sustava za konačnu predaju  
+>> Dogovor oko raspodjele preostalih zadataka 
+
