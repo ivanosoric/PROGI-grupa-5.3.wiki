@@ -148,6 +148,13 @@ Prikazani dijagram aktivnosti prikazuje commitove po tjednima, pri čemu završn
 
 ---
 
+## Ključni izazovi i rješenja
+
+Tijekom izrade projekta susreli smo se s nekoliko tehničkih i organizacijskih izazova koji su zahtijevali dodatni trud i prilagodbu tijekom rada. Najveći problemi odnosili su se na povezivanje frontenda i backend-a, implementaciju osnovnih funkcionalnosti aplikacije te zajednički rad u Git repozitoriju, gdje je ponekad dolazilo do manjih konflikata prilikom spajanja promjena.
+Dodatni izazov bila je integracija autentifikacije korisnika te usklađivanje promjena u backend API-ju s korisničkim sučeljem aplikacije. Također, bilo je potrebno obratiti pažnju na ispravan tijek rada aplikacije i obradu različitih rubnih slučajeva.
+
+Navedeni problemi rješavani su postupno, kroz iterativni razvoj, bolju podjelu zadataka među članovima tima i češću komunikaciju. Tijekom rada stekli smo iskustvo u planiranju razvoja, koordinaciji timskog rada i korištenju Git-a, što je na kraju rezultiralo stabilnom i funkcionalnom aplikacijom te boljom organizacijom rada unutar tima.
+
 
 
 
