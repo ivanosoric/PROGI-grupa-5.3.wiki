@@ -10,3 +10,9 @@
 | 0.8  | Dodana poglavlja o arhitekturi sustava i tehničkim pretpostavkama                     | Ivan Petrović               | 07.11.2024   |
 | 0.9  | Provedena revizija dokumentacije, ispravci i usklađivanje terminologije               | Ivano Sorić                  | 10.11.2024   |
 | 1.0  | Dovršena finalna verzija dokumentacije i priprema za predaju                          | Ivan Petrović               | 12.11.2024   |
+|1.1   |Nadopunjena arhitektura i dizajn sustava | Ivan Petrović | 15.1.2026
+|1.2	|Arhitektura komponenata i razmještaja | Ivan Petrović | 20.1.2026
+|1.3	|Ispitivanje programskog rješenja | Adrijan Lazanja | 22.1.2026
+|1.4	|Tehnologije za implementaciju aplikacije | Ivan Petrović | 22.1.2026
+|1.5| Upute za puštanje u pogon | Katarina Bencun | 23.1.2026
+
